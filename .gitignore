@@ -1,0 +1,20 @@
+# Python
+.venv/
+__pycache__/*.pyc
+
+# Terraform
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+.aws/
+
+# Temporary files
+*.log
