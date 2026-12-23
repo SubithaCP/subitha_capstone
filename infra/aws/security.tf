@@ -185,5 +185,3 @@ resource "aws_s3_bucket_policy" "helix_policy" {
     ]
   })
 }
- 
-has context menu
